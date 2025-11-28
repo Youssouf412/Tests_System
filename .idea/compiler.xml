@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="flight-booking-example-resource" />
+        <module name="flight-booking-example-integration-tests" />
+        <module name="flight-booking-example-resource (1) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example-resource (1) (ca.uqam.mgl7230.tp3.part3)" />
+        <module name="flight-booking-example (2) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example-integration-tests (2) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example-resource (1) (ca.uqam.mgl7230.tp3.part1)" />
+        <module name="flight-booking-example-resource (2) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example (1) (ca.uqam.mgl7230.tp3.part1)" />
+        <module name="flight-booking-example (1) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example-system-tests" />
+        <module name="flight-booking-example" />
+        <module name="flight-booking-example-integration-tests (1) (ca.uqam.mgl7230.tp3.part2)" />
+        <module name="flight-booking-example-backend-resource" />
+        <module name="flight-booking-example-resource (3) (ca.uqam.mgl7230.tp3.part3)" />
+        <module name="flight-booking-example-integration-tests (1) (ca.uqam.mgl7230.tp3.part1)" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
